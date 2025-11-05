@@ -1,0 +1,4 @@
+scRNA_embedding_dataset_filtered/
+.venv/
+all_predictions.pkl
+wandb/
